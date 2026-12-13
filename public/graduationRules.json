@@ -1,0 +1,101 @@
+
+{
+  "university": "한남대학교",
+  "department": "경영정보학과",
+  "academicYear": 2026,
+  "semester": 2,
+  "graduation": {
+    "supportedAdmissionYear": 2023,
+    "totalCredits": 120,
+    "generalEducationCredits": 30,
+    "commonGeneralCredits": 13,
+    "entrepreneurshipCredits": 1,
+    "balancedGeneralCredits": 16,
+    "minimumBalancedAreas": 5,
+    "majorRequiredCredits": null,
+    "majorElectiveCredits": null,
+    "departmentBasicCredits": null
+  },
+  "requiredCourses": [
+    {
+      "name": "사고와글쓰기",
+      "credits": 2,
+      "required": true
+    },
+    {
+      "name": "독서와의사소통",
+      "credits": 2,
+      "required": true
+    },
+    {
+      "name": "College English",
+      "credits": 2,
+      "required": true
+    },
+    {
+      "name": "창의적사고와프로그래밍",
+      "credits": 3,
+      "required": true
+    },
+    {
+      "name": "성서와인성",
+      "credits": 3,
+      "required": true
+    },
+    {
+      "name": "자기계발과미래설계",
+      "credits": 1,
+      "required": true
+    },
+    {
+      "name": "기업가정신",
+      "credits": 1,
+      "required": true
+    },
+    {
+      "name": "채플",
+      "credits": 0,
+      "requiredCount": 4,
+      "required": true
+    }
+  ],
+  "balancedGeneralAreas": [
+    "문학/예술",
+    "역사/철학/종교학",
+    "정치학/경제학",
+    "사회학/문화학/심리학",
+    "수학/물리학/화학/생물학",
+    "지구과학/기술/정보/인터넷/환경",
+    "정서적 체험",
+    "신체적 체험",
+    "사회적 체험"
+  ],
+  "registration": {
+    "defaultMaxCredits": 17,
+    "excellentStudentGpa": 4.2,
+    "excellentStudentMaxCredits": 19,
+    "creditSaveMaximum": 3,
+    "preventDuplicateCourses": true,
+    "preventTimeConflict": true
+  },
+  "retake": {
+    "applicableFromYear": 2015,
+    "eligibleGrades": [
+      "C+",
+      "C0",
+      "D+",
+      "D0",
+      "F"
+    ],
+    "maximumGrade": "A-",
+    "preventDuplicateCredit": true
+  },
+  "excludedFeatures": [
+    "졸업인증제",
+    "토익 점수 관리",
+    "자격증 관리",
+    "비교과 활동 관리"
+  ],
+  "source": "한남대학교 2026-2 수강편람 및 수업시간표 260828.xlsx",
+  "notice": "2023학번 기준 우선 적용. 학과별 전공 이수학점 및 기타 학번의 세부 기준은 추가 확인 필요."
+}
